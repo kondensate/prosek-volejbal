@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-11-29T07:39:52.527578+00:00",
+  "updatedAt": "2026-11-29T20:40:19.801199+00:00",
   "events": [
-    {
-      "d": "2026-11-29",
-      "t": "09:00",
-      "c": "U18",
-      "type": "Extraliga",
-      "h": "SK Prosek Praha",
-      "a": "VK Dukla Liberec",
-      "v": "ZŠ Oskara Nedbala České Budějovice",
-      "uid": "game-957960@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
-    {
-      "d": "2026-11-29",
-      "t": "13:00",
-      "c": "U18",
-      "type": "Extraliga",
-      "h": "SK Volejbal Kolín",
-      "a": "SK Prosek Praha",
-      "v": "ZŠ Oskara Nedbala České Budějovice",
-      "uid": "game-957962@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
     {
       "d": "2026-12-05",
       "t": "10:00",
