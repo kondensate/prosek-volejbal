@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:31:12.058945+00:00",
+  "updatedAt": "2026-12-02T02:58:10.544903+00:00",
   "events": [
     {
       "d": "2026-12-05",
@@ -179,6 +179,17 @@
     },
     {
       "d": "2027-01-23",
+      "t": "10:00",
+      "c": "U18",
+      "type": "Extraliga",
+      "h": "SK Volejbal Kolín",
+      "a": "SK Prosek Praha",
+      "v": "hala STAV,SOŠ Kolín",
+      "uid": "game-961278@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-01-23",
       "t": "14:00",
       "c": "Muži",
       "type": "2. liga muži",
@@ -186,6 +197,39 @@
       "a": "SK Prosek Praha",
       "v": "Hala PF ZČU Plzeň",
       "uid": "game-924422@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-01-23",
+      "t": "14:00",
+      "c": "U18",
+      "type": "Extraliga",
+      "h": "SK Kojetín 2016",
+      "a": "SK Prosek Praha",
+      "v": "hala STAV,SOŠ Kolín",
+      "uid": "game-961280@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-01-24",
+      "t": "09:00",
+      "c": "U18",
+      "type": "Extraliga",
+      "h": "SK Prosek Praha",
+      "a": "VK Trox Příbram",
+      "v": "hala STAV,SOŠ Kolín",
+      "uid": "game-961283@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-01-24",
+      "t": "13:00",
+      "c": "U18",
+      "type": "Extraliga",
+      "h": "VK Lvi Praha",
+      "a": "SK Prosek Praha",
+      "v": "hala STAV,SOŠ Kolín",
+      "uid": "game-961285@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
     {
