@@ -1,50 +1,6 @@
 {
-  "updatedAt": "2026-12-05T07:59:35.231487+00:00",
+  "updatedAt": "2026-12-05T20:40:07.154765+00:00",
   "events": [
-    {
-      "d": "2026-12-05",
-      "t": "10:00",
-      "c": "Muži",
-      "type": "2. liga muži",
-      "h": "Volejbal Sokolov",
-      "a": "SK Prosek Praha",
-      "v": "Nová sportovní hala ISŠTE Sokolov",
-      "uid": "game-924378@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
-    {
-      "d": "2026-12-05",
-      "t": "12:00",
-      "c": "U20",
-      "type": "Extraliga",
-      "h": "Spartak Velké Meziříčí",
-      "a": "SK Prosek Praha",
-      "v": "Hala Střední pedagogické školy",
-      "uid": "game-958635@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
-    {
-      "d": "2026-12-05",
-      "t": "14:00",
-      "c": "Muži",
-      "type": "2. liga muži",
-      "h": "Volejbal Sokolov",
-      "a": "SK Prosek Praha",
-      "v": "Nová sportovní hala ISŠTE Sokolov",
-      "uid": "game-924383@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
-    {
-      "d": "2026-12-05",
-      "t": "18:00",
-      "c": "U20",
-      "type": "Extraliga",
-      "h": "VK Brno",
-      "a": "SK Prosek Praha",
-      "v": "Hala Střední pedagogické školy",
-      "uid": "game-958638@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
     {
       "d": "2026-12-06",
       "t": "13:00",
