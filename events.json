@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-12-06T07:46:39.251905+00:00",
+  "updatedAt": "2026-12-06T20:41:16.191261+00:00",
   "events": [
-    {
-      "d": "2026-12-06",
-      "t": "13:00",
-      "c": "U20",
-      "type": "Extraliga",
-      "h": "SK Prosek Praha",
-      "a": "VK Lvi Praha",
-      "v": "Hala Střední pedagogické školy",
-      "uid": "game-958641@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
-    {
-      "d": "2026-12-06",
-      "t": "17:00",
-      "c": "U20",
-      "type": "Extraliga",
-      "h": "SK Prosek Praha",
-      "a": "VK Karlovarsko",
-      "v": "Hala Střední pedagogické školy",
-      "uid": "game-958643@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
     {
       "d": "2026-12-12",
       "t": "10:00",
