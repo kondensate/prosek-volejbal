@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:30:49.382925+00:00",
+  "updatedAt": "2026-12-08T02:15:47.241526+00:00",
   "events": [
     {
       "d": "2026-12-12",
@@ -179,6 +179,17 @@
     },
     {
       "d": "2027-01-30",
+      "t": "10:00",
+      "c": "U20",
+      "type": "Extraliga",
+      "h": "SK Volejbal Kolín",
+      "a": "SK Prosek Praha",
+      "v": "",
+      "uid": "game-961711@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-01-30",
       "t": "14:00",
       "c": "Muži",
       "type": "2. liga muži",
@@ -186,6 +197,39 @@
       "a": "TJ Praga",
       "v": "SH SK Prosek,Lovosická,190 00 Praha",
       "uid": "game-924431@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-01-30",
+      "t": "14:00",
+      "c": "U20",
+      "type": "Extraliga",
+      "h": "VK Brno",
+      "a": "SK Prosek Praha",
+      "v": "",
+      "uid": "game-961713@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-01-31",
+      "t": "09:00",
+      "c": "U20",
+      "type": "Extraliga",
+      "h": "SK Prosek Praha",
+      "a": "VK Trox Příbram",
+      "v": "",
+      "uid": "game-961716@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-01-31",
+      "t": "13:00",
+      "c": "U20",
+      "type": "Extraliga",
+      "h": "VK Dukla Liberec",
+      "a": "SK Prosek Praha",
+      "v": "",
+      "uid": "game-961718@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
     {
