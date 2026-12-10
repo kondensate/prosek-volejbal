@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:39:39.987070+00:00",
+  "updatedAt": "2026-12-10T03:18:26.047257+00:00",
   "events": [
     {
       "d": "2026-12-12",
@@ -184,7 +184,7 @@
       "type": "Extraliga",
       "h": "SK Volejbal Kolín",
       "a": "SK Prosek Praha",
-      "v": "",
+      "v": "hala STAV,SOŠ Kolín,Brankovická 1417,280 02 Kolín",
       "uid": "game-961711@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
@@ -206,7 +206,7 @@
       "type": "Extraliga",
       "h": "VK Brno",
       "a": "SK Prosek Praha",
-      "v": "",
+      "v": "hala STAV,SOŠ Kolín,Brankovická 1417,280 02 Kolín",
       "uid": "game-961713@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
@@ -217,7 +217,7 @@
       "type": "Extraliga",
       "h": "SK Prosek Praha",
       "a": "VK Trox Příbram",
-      "v": "",
+      "v": "hala STAV,SOŠ Kolín,Brankovická 1417,280 02 Kolín",
       "uid": "game-961716@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
@@ -228,7 +228,7 @@
       "type": "Extraliga",
       "h": "VK Dukla Liberec",
       "a": "SK Prosek Praha",
-      "v": "",
+      "v": "hala STAV,SOŠ Kolín,Brankovická 1417,280 02 Kolín",
       "uid": "game-961718@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
