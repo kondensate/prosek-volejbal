@@ -1,50 +1,6 @@
 {
-  "updatedAt": "2026-12-12T09:44:13.401744+00:00",
+  "updatedAt": "2026-12-13T04:38:33.700845+00:00",
   "events": [
-    {
-      "d": "2026-12-12",
-      "t": "10:00",
-      "c": "Muži",
-      "type": "2. liga muži",
-      "h": "SK Prosek Praha",
-      "a": "VK Trox Příbram B",
-      "v": "SH SK Prosek,Lovosická 559/32,190 00 Praha",
-      "uid": "game-924384@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
-    {
-      "d": "2026-12-12",
-      "t": "12:00",
-      "c": "U22",
-      "type": "Extraliga",
-      "h": "AERO Odolena Voda",
-      "a": "SK Prosek Praha",
-      "v": "ZŠ Komenského,Komenského 1/22,594 01 Velké Meziříčí",
-      "uid": "game-960148@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
-    {
-      "d": "2026-12-12",
-      "t": "14:00",
-      "c": "Muži",
-      "type": "2. liga muži",
-      "h": "SK Prosek Praha",
-      "a": "VK Trox Příbram B",
-      "v": "SH SK Prosek,Lovosická 559/32,190 00 Praha",
-      "uid": "game-924389@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
-    {
-      "d": "2026-12-12",
-      "t": "16:00",
-      "c": "U22",
-      "type": "Extraliga",
-      "h": "VSK Zlín",
-      "a": "SK Prosek Praha",
-      "v": "ZŠ Komenského,Komenského 1/22,594 01 Velké Meziříčí",
-      "uid": "game-960149@cvf.cz",
-      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
-    },
     {
       "d": "2026-12-13",
       "t": "12:00",
