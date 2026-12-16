@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:41:12.153647+00:00",
+  "updatedAt": "2026-12-16T21:12:29.140743+00:00",
   "events": [
     {
       "d": "2027-01-09",
@@ -190,6 +190,17 @@
     },
     {
       "d": "2027-02-06",
+      "t": "12:00",
+      "c": "U22",
+      "type": "Extraliga",
+      "h": "SK Prosek Praha",
+      "a": "VK PFN Znojmo",
+      "v": "Sportovní hala Datart Zlín,U Zimního stadionu 4286,760 01 Zlín",
+      "uid": "game-962237@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-02-06",
       "t": "14:00",
       "c": "Muži",
       "type": "2. liga muži",
@@ -197,6 +208,28 @@
       "a": "VK Karlovarsko C",
       "v": "SH SK Prosek,Lovosická 559/32,190 00 Praha",
       "uid": "game-924441@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-02-06",
+      "t": "18:00",
+      "c": "U22",
+      "type": "Extraliga",
+      "h": "VSK Zlín",
+      "a": "SK Prosek Praha",
+      "v": "Sportovní hala Datart Zlín,U Zimního stadionu 4286,760 01 Zlín",
+      "uid": "game-962239@cvf.cz",
+      "source": "https://www.cvf.cz/souteze/celostatni-souteze"
+    },
+    {
+      "d": "2027-02-07",
+      "t": "10:00",
+      "c": "U22",
+      "type": "Extraliga",
+      "h": "SK Prosek Praha",
+      "a": "Green Volley Frýdek-Místek,z.s.",
+      "v": "Sportovní hala Datart Zlín,U Zimního stadionu 4286,760 01 Zlín",
+      "uid": "game-962240@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
     {
