@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:46:22.819531+00:00",
+  "updatedAt": "2026-12-22T14:18:33.490918+00:00",
   "events": [
     {
       "d": "2027-01-09",
@@ -193,9 +193,9 @@
       "t": "12:00",
       "c": "U22",
       "type": "Extraliga",
-      "h": "SK Prosek Praha",
-      "a": "VK PFN Znojmo",
-      "v": "Sportovní hala Datart Zlín,U Zimního stadionu 4286,760 01 Zlín",
+      "h": "Green Volley Frýdek-Místek,z.s.",
+      "a": "SK Prosek Praha",
+      "v": "Gymnázium Dr. Karla Polesného,náměstí Komenského 945/4,669 02 Znojmo",
       "uid": "game-962237@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
@@ -212,24 +212,24 @@
     },
     {
       "d": "2027-02-06",
-      "t": "18:00",
+      "t": "16:00",
       "c": "U22",
       "type": "Extraliga",
       "h": "VSK Zlín",
       "a": "SK Prosek Praha",
-      "v": "Sportovní hala Datart Zlín,U Zimního stadionu 4286,760 01 Zlín",
-      "uid": "game-962239@cvf.cz",
+      "v": "Gymnázium Dr. Karla Polesného,náměstí Komenského 945/4,669 02 Znojmo",
+      "uid": "game-962238@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
     {
       "d": "2027-02-07",
-      "t": "10:00",
+      "t": "12:00",
       "c": "U22",
       "type": "Extraliga",
       "h": "SK Prosek Praha",
-      "a": "Green Volley Frýdek-Místek,z.s.",
-      "v": "Sportovní hala Datart Zlín,U Zimního stadionu 4286,760 01 Zlín",
-      "uid": "game-962240@cvf.cz",
+      "a": "VK PFN Znojmo",
+      "v": "Gymnázium Dr. Karla Polesného,náměstí Komenského 945/4,669 02 Znojmo",
+      "uid": "game-962241@cvf.cz",
       "source": "https://www.cvf.cz/souteze/celostatni-souteze"
     },
     {
